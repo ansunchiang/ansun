@@ -179,7 +179,7 @@ function generateNarrativeInsights(trends) {
   if (cooling.length > 0) {
     insights.push({
       type: 'warning',
-      message: `${cooling.map(t => t.name).概念热度下降，谨慎追高`,
+      message: `${cooling.map(t => t.name).join('、')} 概念热度下降，谨慎追高`,
       action: '观望'
     });
   }
